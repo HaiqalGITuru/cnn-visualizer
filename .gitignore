@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Training data: ~700 MB, re-create with `python download_quickdraw.py` and `python prep.py`
+data/
+
+# Local history of drawings made in the app
+riwayat/
+
+# Indonesian duplicates kept locally after the English translation
+Jalankan CNN Visualizer.bat
+Latih Ulang Model.bat
+gen_sintetis.py
+
+# Project report (may contain personal details); remove this line to publish it
+Laporan Proyek CNN Visualizer - Pengenal Bentuk.pdf

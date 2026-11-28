@@ -1,0 +1,6 @@
+torch
+torchvision
+fastapi
+uvicorn[standard]   # [standard] wajib: tanpa ini WebSocket tidak jalan
+pillow
+numpy

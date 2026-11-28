@@ -1,0 +1,13 @@
+{
+  "title": "CNN Visualizer",
+  "subtitle": "See step by step how a neural network (CNN) recognizes your drawing",
+  "call_to_action": "Draw one shape on the tablet, then press RECOGNIZE",
+  "demo_after_seconds": 20,
+  "tablet_clear_after_seconds": 90,
+  "speed": 1.0,
+  "save_history": true,
+  "sound": true,
+  "volume": 0.8,
+  "volume_demo": 0.35,
+  "math_panel": true
+}

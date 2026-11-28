@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>CNN Visualizer — Shapes</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <!-- drawing pad (tablet) -->
+    <section id="draw-panel">
+      <div class="d-head">
+        <div class="muted">Draw <b>one</b> shape</div>
+        <button id="btn-full" class="ghost icon" title="Full screen">⛶</button>
+      </div>
+      <canvas id="pad"></canvas>
+      <div class="row">
+        <button id="btn-go">Recognize</button>
+        <button id="btn-undo" class="ghost">↶ Undo</button>
+        <button id="btn-clear" class="ghost">Clear</button>
+      </div>
+      <div id="tab-result" class="muted">Draw as big as you can, then press <b>Recognize</b>.</div>
+      <div id="classes"></div>
+    </section>
+
+    <!-- big screen (TV) -->
+    <section id="view-panel">
+      <div id="three"></div>
+      <header id="brand">
+        <div id="title"></div>
+        <div id="subtitle"></div>
+        <div id="demo-badge">DEMO · drawing from the Quick, Draw! dataset</div>
+      </header>
+      <div id="result-card">
+        <canvas id="r-icon" width="220" height="220"></canvas>
+        <div id="r-label"></div>
+        <div id="r-prob"></div>
+        <ol id="r-top"></ol>
+      </div>
+      <div id="stage-box">
+        <div id="stage-steps"></div>
+        <div id="stage-title"></div>
+        <div id="stage-caption"></div>
+      </div>
+      <div id="cta"></div>
+      <button id="sound-btn" hidden>🔊 Tap to enable sound</button>
+      <div id="math"></div>
+      <div id="footer"><span id="status">connecting…</span><span id="acc"></span></div>
+    </section>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
